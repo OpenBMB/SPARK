@@ -157,6 +157,6 @@ If you find this work useful, please cite our paper and give us a shining star ð
 ### ðŸ“§ Contact
 If you have questions, collaboration opportunities, or potential PhD opportunities in the United States, please feel free to email:
 ```
-ruochangli@gmail.com
+liruochang@mails.neu.edu.cn
 ```
 
